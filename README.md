@@ -109,7 +109,8 @@ Dataset contains customer reviews with information including:
 
 Example:
 
-![Dashboard](images/dashboard.png)
+![Dashboard](<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/fe6c8950-5f05-4043-8bd1-de5d35682bf0" />
+)
 
 ---
 
@@ -149,11 +150,3 @@ Example:
 **Suman Verma**
 
 B.Tech (Data Science)
-
-GitHub: https://github.com/YourUsername
-
-LinkedIn: https://linkedin.com/in/YourLinkedIn
-
----
-
-⭐ If you found this project helpful, don't forget to Star the repository.
