@@ -103,17 +103,6 @@ Dataset contains customer reviews with information including:
 
 ---
 
-## 📷 Dashboard Preview
-
-> Add a screenshot here after uploading.
-
-Example:
-
-![Dashboard](<img width="1920" height="1080" alt="Screenshot (4)" src="https://github.com/user-attachments/assets/fe6c8950-5f05-4043-8bd1-de5d35682bf0" />
-)
-
----
-
 ## 🚀 How to Use
 
 1. Download the Tableau workbook.
